@@ -12,6 +12,15 @@ Claude Code's webview CSS applies a global rule that forces all text to render l
 
 This breaks Hebrew, Arabic, and any other RTL language — text appears reversed and unreadable.
 
+Before : 
+
+<img width="687" height="513" alt="before" src="https://github.com/user-attachments/assets/3f473ae3-bcd8-41f2-8728-26a820d25b4b" />
+
+After : 
+
+<img width="638" height="324" alt="after" src="https://github.com/user-attachments/assets/c0b3e751-c5f2-4052-be7a-fde053552692" />
+
+
 ## The Fix
 
 Change `bidi-override` to `normal`:
@@ -77,6 +86,17 @@ The [`skill/`](skill/) directory contains a reusable Claude Code skill that auto
 ```
 
 הערך `bidi-override` דורס את האלגוריתם הדו-כיווני (BiDi) של הדפדפן, מה שגורם לטקסט בעברית/ערבית להופיע הפוך ולא קריא.
+
+לפני : 
+
+<img width="687" height="513" alt="before" src="https://github.com/user-attachments/assets/75796990-26ba-4517-8ff2-185c9b4071f6" />
+
+
+אחרי : 
+
+
+<img width="638" height="324" alt="after" src="https://github.com/user-attachments/assets/d2f472ba-328a-475a-b1dc-6db028ece914" />
+
 
 ## התיקון
 
